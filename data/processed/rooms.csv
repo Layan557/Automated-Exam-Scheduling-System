@@ -1,0 +1,8 @@
+room_id,room_code,capacity,penalty
+0,HALL-00,260,0
+1,HALL-01,100,0
+2,HALL-02,129,50
+3,HALL-03,60,50
+4,HALL-04,77,0
+5,HALL-05,65,0
+6,HALL-06,111,0

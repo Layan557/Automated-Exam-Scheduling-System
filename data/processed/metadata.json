@@ -1,0 +1,35 @@
+{
+  "source_benchmark_file": "exam_comp_set1.exam",
+  "source_file_path": "D:\\StudentsKSAProjects\\Students Final Year Projects\\\u0645\u0634\u0631\u0648\u0639 \u062a\u062e\u0631\u062c - G4\\Final Project\\data\\raw\\itc2007\\exam_comp_set1.exam",
+  "source_file_size_bytes": 193385,
+  "generated_at_utc": "2026-09-22T19:48:17.762320+00:00",
+  "summary_statistics": {
+    "exam_count": 607,
+    "student_count": 7883,
+    "enrollment_count": 32380,
+    "period_count": 54,
+    "room_count": 7,
+    "total_seating_capacity": 802,
+    "period_hard_constraints": 12,
+    "room_hard_constraints": 0,
+    "institutional_weights": {
+      "two_in_a_row": 7,
+      "two_in_a_day": 5,
+      "period_spread": 5,
+      "non_mixed_durations": 10,
+      "front_load": [
+        100,
+        30,
+        5
+      ]
+    }
+  },
+  "exported_files": {
+    "exams": "exams.csv",
+    "students": "students.csv",
+    "enrollments": "enrollments.csv",
+    "rooms": "rooms.csv",
+    "time_slots": "time_slots.csv",
+    "benchmark_constraints": "benchmark_constraints.csv"
+  }
+}

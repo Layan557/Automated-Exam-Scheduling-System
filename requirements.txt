@@ -1,0 +1,19 @@
+# Core Web & UI Framework
+streamlit>=1.32.0
+
+# Constraint Optimization Engine
+ortools>=9.9.0
+
+# Database & Object Relational Mapping (ORM)
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
+
+# Cryptography & Security
+bcrypt>=4.0.0
+
+# Data Processing & Utilities
+pandas>=2.2.0
+python-dotenv>=1.0.0
+
+# Testing & Quality Assurance
+pytest>=8.0.0

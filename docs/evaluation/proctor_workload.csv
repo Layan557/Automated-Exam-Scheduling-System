@@ -1,0 +1,7 @@
+instance,scale,exams,mode,total_proctors,active_assigned_proctors,min_exams_per_proctor,avg_exams_per_proctor,max_exams_per_proctor,workload_range
+exam_comp_set1,Small,10,Feasible-Only,14,6,1,1.67,3,2
+exam_comp_set1,Small,10,Optimized,14,7,1,1.43,3,2
+exam_comp_set1,Medium,20,Feasible-Only,14,7,1,2.86,5,4
+exam_comp_set1,Medium,20,Optimized,14,14,1,1.43,5,4
+exam_comp_set1,Large,35,Feasible-Only,14,13,1,2.69,6,5
+exam_comp_set1,Large,35,Optimized,14,0,0,0.00,0,0

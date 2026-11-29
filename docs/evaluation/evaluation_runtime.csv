@@ -1,0 +1,7 @@
+instance,scale,exams,students,rooms,slots,mode,run_1_time,run_2_time,run_3_time,min_time,avg_time,max_time,status,hard_violations,objective
+exam_comp_set1,Small,10,878,7,54,Feasible-Only,5.171,6.780,5.479,5.171,5.810,6.780,OPTIMAL,0,0.0
+exam_comp_set1,Small,10,878,7,54,Optimized,17.765,16.581,17.529,16.581,17.292,17.765,OPTIMAL,0,575.0
+exam_comp_set1,Medium,20,1071,7,54,Feasible-Only,14.978,13.794,13.367,13.367,14.046,14.978,OPTIMAL,0,0.0
+exam_comp_set1,Medium,20,1071,7,54,Optimized,40.372,40.371,40.519,40.371,40.420,40.519,FEASIBLE,0,1259.0
+exam_comp_set1,Large,35,1514,7,54,Feasible-Only,33.381,33.179,,33.179,33.280,33.381,OPTIMAL,0,0.0
+exam_comp_set1,Large,35,1514,7,54,Optimized,53.118,52.045,,52.045,52.582,53.118,UNKNOWN,35,0.0

@@ -1,0 +1,7 @@
+instance,scale,exams,mode,sc1_day_distribution,sc2_room_utilization,sc3_proctor_balance,sc4_student_consecutive,sc5_period_penalty,sc6_room_penalty,total_raw_penalty,total_weighted_penalty
+exam_comp_set1,Small,10,Feasible-Only,10,506,10,39,70,50,685,851
+exam_comp_set1,Small,10,Optimized,10,495,10,0,0,50,565,575
+exam_comp_set1,Medium,20,Feasible-Only,20,1167,20,93,120,300,1720,2112
+exam_comp_set1,Medium,20,Optimized,20,582,6,71,190,100,969,1259
+exam_comp_set1,Large,35,Feasible-Only,30,2915,15,114,310,350,3734,4205
+exam_comp_set1,Large,35,Optimized,0,0,0,0,0,0,0,0
